@@ -8,7 +8,6 @@ persist.bluetooth.bqr.min_interval_ms=60000
 
 # Display
 debug.sf.enable_hwc_vds=1
-ro.surface_flinger.panel_refresh_rate_node=/sys/kernel/oplus_display/test_te
 
 # CNE
 persist.vendor.cne.feature=1
